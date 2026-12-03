@@ -60,6 +60,9 @@
     "should": "^8.3.1",
     "zaproxy": "^0.2.0"
   },
-  "repository": "https://github.com/OWASP/NodejsGoat",
+  "repository": "https://github.com/EdPolkadot/NodeGoat-benchmark",
+  "bugs": {
+    "url": "https://github.com/EdPolkadot/NodeGoat-benchmark/security/advisories/new"
+  },
   "license": "Apache 2.0"
 }
